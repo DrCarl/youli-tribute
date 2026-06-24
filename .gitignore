@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.superpowers/
+.DS_Store
+
+# build artifacts
+*.zip
+dist-keepsake/
+
+# 媒体素材不入库（体积大 / 含个人照片 / 课件为学校版权）；仅本地与已部署站点保留
+public/assets/decks/
+public/assets/works/
+public/assets/practice/
+public/assets/map/
+public/assets/teacher/
+public/assets/img/
+
+# 旧 git 历史备份
+.git-bak/

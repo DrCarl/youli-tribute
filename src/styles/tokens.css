@@ -1,0 +1,48 @@
+:root {
+  --radius: 14px;
+  --glass: rgba(255, 255, 255, 0.07);
+  --glass-border: rgba(255, 255, 255, 0.16);
+  --line: rgba(255, 255, 255, 0.12);
+  --ink: #f3e9e6;
+  --ink-dim: rgba(243, 233, 230, 0.62);
+  --font-display: 'Smiley Sans', 'Noto Sans SC', system-ui, sans-serif;
+  --font-body: 'Noto Sans SC', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+[data-theme='mlkh'] {
+  --bg: #160505; --bg-soft: #2a0808;
+  --accent: #ff3b30; --accent-2: #ff7a4d;
+  --accent-grad: linear-gradient(92deg, #ff3b30, #ff7a4d, #ff2d6b);
+  --field: radial-gradient(80% 90% at 64% 42%, #9a1616 0%, #5a0f0f 42%, #2a0808 72%, #160505 100%);
+}
+[data-theme='ggyc'] {
+  --bg: #130f1e; --bg-soft: #1d1730;
+  --accent: #c9b6ff; --accent-2: #ff8a6b;
+  --accent-grad: linear-gradient(92deg, #c9b6ff, #ff8a6b);
+  --field: radial-gradient(80% 90% at 64% 42%, #6d5b9e 0%, #2f2750 45%, #130f1e 100%);
+}
+[data-theme='yzbs'] {
+  --bg: #0c0c0d; --bg-soft: #16161a;
+  --accent: #e6c34a; --accent-2: #f0d98a;
+  --accent-grad: linear-gradient(92deg, #e6c34a, #f0d98a);
+  --field: radial-gradient(80% 90% at 64% 42%, #3a3a40 0%, #1a1a1d 50%, #0c0c0d 100%);
+}
+[data-theme='neon'] {
+  --bg: #0a0a16; --bg-soft: #12122a;
+  --accent: #ff4fa3; --accent-2: #38bdf8;
+  --accent-grad: linear-gradient(92deg, #ff4fa3, #a78bfa, #38bdf8);
+  --field: radial-gradient(80% 90% at 64% 42%, #7c3aed 0%, #311a5e 48%, #0a0a16 100%);
+}
+[data-theme='sunset'] {
+  --bg: #140a12; --bg-soft: #20131c;
+  --accent: #ff7e6b; --accent-2: #ffd27a;
+  --accent-grad: linear-gradient(92deg, #ffd27a, #ff7e6b, #ff5e8a);
+  --field: radial-gradient(80% 90% at 64% 42%, #c2410c 0%, #5a1f12 48%, #140a12 100%);
+}
+[data-theme='noir'] {
+  --bg: #0b0b0d; --bg-soft: #15151a;
+  --accent: #5b8cff; --accent-2: #cdd6ff;
+  --accent-grad: linear-gradient(92deg, #cdd6ff, #5b8cff);
+  --field: radial-gradient(80% 90% at 64% 42%, #2a3550 0%, #15151f 50%, #0b0b0d 100%);
+}
+html, body { background: var(--bg); }

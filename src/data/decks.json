@@ -1,0 +1,27 @@
+{
+  "eyebrow": "课件库 · DECKS",
+  "title": "课件预览与下载",
+  "intro": "大王上课用的课件都在这儿，点开即可下载原件。",
+  "items": [
+    { "n": "开班", "name": "开班典礼 2026", "file": "开班典礼 2026.pptx", "type": "PPTX" },
+    { "n": "01", "name": "入学测试", "file": "第1课 入学测试.docx", "type": "DOCX" },
+    { "n": "02", "name": "气息", "file": "第2课 气息.pptx", "type": "PPTX" },
+    { "n": "03", "name": "声带控制", "file": "第3课 声带控制.pptx", "type": "PPTX" },
+    { "n": "04", "name": "真假声与头声", "file": "第4课 真假声与头声.pptx", "type": "PPTX" },
+    { "n": "06", "name": "声音通道的打开", "file": "第6课 声音通道的打开.pptx", "type": "PPTX" },
+    { "n": "07", "name": "共鸣腔体", "file": "第7课 共鸣腔体.pptx", "type": "PPTX" },
+    { "n": "08", "name": "歌唱中的咬字", "file": "第8课 歌唱中的咬字.pptx", "type": "PPTX" },
+    { "n": "10", "name": "歌曲演唱技巧（1）", "file": "第10课 歌曲演唱技巧（1）.pptx", "type": "PPTX" },
+    { "n": "13", "name": "如何唱出歌曲情感", "file": "第13课 如何唱出歌曲情感.pptx", "type": "PPTX" },
+    { "n": "14", "name": "音乐风格", "file": "第14课 音乐风格.pptx", "type": "PPTX" },
+    { "n": "16", "name": "混声体系和换声概念", "file": "第16课 混声体系和换声概念.pptx", "type": "PPTX" },
+    { "n": "17", "name": "弱混与边缘化发声", "file": "第17课 弱混与边缘化发声.pptx", "type": "PPTX" },
+    { "n": "18", "name": "R&B风格与转音技巧", "file": "第18课 R&B风格与转音技巧.pptx", "type": "PPTX" },
+    { "n": "20", "name": "咽音技巧", "file": "第20课 咽音技巧.pptx", "type": "PPTX" },
+    { "n": "21", "name": "中国风与戏腔技巧", "file": "第21课 中国风与戏腔技巧.pptx", "type": "PPTX" },
+    { "n": "23", "name": "强混声技巧学习", "file": "第23课 强混声技巧学习.pptx", "type": "PPTX" },
+    { "n": "24", "name": "摇滚风格与撕裂音技巧", "file": "第24课 摇滚风格与撕裂音技巧.pptx", "type": "PPTX" },
+    { "n": "25", "name": "民谣风格与烟嗓技巧", "file": "第25课 民谣风格与烟嗓技巧.pptx", "type": "PPTX" },
+    { "n": "26", "name": "K歌技巧和嗓音保护", "file": "第26课 K歌技巧和嗓音保护.pptx", "type": "PPTX" }
+  ]
+}
